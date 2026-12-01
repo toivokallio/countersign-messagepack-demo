@@ -5,7 +5,7 @@
 # and the signature itself must verify against snapshot/keys/<name>.pub. In production this map belongs inside the
 # signed mandate, so changing who may sign needs the mandate owner's signature too.
 owners:
-  Toivo: Zawaer
+  Toivo: toivokallio
   # Rene: <GitHub login>   (not mapped yet: Rene's areas are docs and build, none of the four changes is primarily his)
 
 branch_pattern: 'ju26-(?:issue-)?(?P<change>\d+|demo-[a-z0-9-]+)'   # ju26-issue-<n> or ju26-demo-<name> -> change id (requirements/<id>.yaml, evidence/<id>/)
